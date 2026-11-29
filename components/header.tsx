@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react"
 import { Menu, X, ArrowUpRight } from "lucide-react"
 import Link from "next/link"
+import Logo from "./logo"
 
 const navLinks = [
   { name: "Posts", href: "/" },
@@ -24,14 +25,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur-md">
       <div className="ds-container flex min-h-[4.5rem] items-center justify-between gap-6">
-        <Link
-          href="/"
-          className="flex items-center gap-2.5 min-h-11 text-lg font-semibold tracking-tight text-foreground"
-        >
-          <span aria-hidden="true" className="block h-2.5 w-2.5 rounded-full bg-primary" />
-          Bishow B.
-          <span className="ds-label text-subtle">/ blog</span>
-        </Link>
+          <Logo service="Blog" />
 
         <nav aria-label="Main" className="hidden md:flex items-center gap-1">
           {navLinks.map((link) => {
